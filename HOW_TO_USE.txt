@@ -1,0 +1,41 @@
+KNM ATLAS 0.7  -  free and open source (MIT licence).
+
+LIVE AI (no copy and paste)
+First time only:
+1. Open "KNM Atlas.exe". "Live AI / gpt-oss 120B (Groq)" is chosen at the top.
+2. Click Server, then Get free key. Sign in on the Groq website and create a key.
+3. Copy the key, paste it in Atlas and press Save. It is remembered, locked to your Windows account.
+Every time: write your request and press Ask agent (or Plan, Run plan, Review, Build website). The answer comes by itself.
+In Video Studio, Ask model works in the same way.
+The free plan has limits for each minute and each day. If Atlas says the limit is used up, wait a minute.
+Your text goes to Groq, a company in the USA. Do not send client papers.
+
+KAGGLE FOR WRITING (only if you want it)
+Choose "Kaggle + Ollama" at the top. Run STEP 1 and 2 of KNM-Atlas-Kaggle.ipynb on Kaggle. Atlas copies the question, you paste it there, and Kaggle reply brings the answer back.
+
+KAGGLE'S RULES
+Use it for your own tests and learning, not for client or paid work, and not as a permanent server. Do not add a tunnel (ngrok, cloudflared): Kaggle can close your account for it. That is why Kaggle needs copy and paste.
+Do not paste client papers or private details. Your text goes to Kaggle, which belongs to Google.
+
+VIDEO STUDIO
+Press Ask model, then Append scenes from reply.
+
+AI VIDEO OF 5 TO 60 SECONDS WITH WAN
+1. In Atlas press Wan script (top right). Write the topic, choose the length, press Write shots with AI.
+2. Read the shots, change what you like, press Make script, then Copy script.
+3. On Kaggle open a new notebook. Session options: GPU T4 x2, Internet On. Private.
+4. Paste the script in the empty cell and run it. Start with 5 seconds.
+5. Download wan-video.mp4 (full video) or wan-clips.zip (each shot) from Output, before you stop the session.
+6. For captions and voice: in Video Studio press Add media and choose wan-clips.zip. Then Voice-over and Export MP4.
+A long video is many shots of 5 seconds joined together. One shot takes about 5 to 7 minutes, plus 5 to 8 minutes for the first download.
+For 30 seconds or more, on Kaggle use Save Version, then Save & Run All. You can then close the page.
+The full guide with pictures is in the PDF.
+
+Quick clip without Kaggle: press Generate clip, then No. It uses a free public service, which can be slow or busy.
+Export MP4 uses FFmpeg, which is already on this laptop.
+
+GOOD TO KNOW
+Other AI: click the list at the top, then Server (Ollama on a computer, LM Studio, Gemini, Z.ai). These other keys are never saved.
+AI makes mistakes. Check names, figures and law yourself.
+Your own agents are in %LOCALAPPDATA%\KNM-Atlas\Agents.
+The program code is in the src folder of the GitHub project.
